@@ -25,7 +25,9 @@ The scripted demo scores **1.0** in about 34 seconds of robot time.
 
 ## Diagnosing and fixing the demo
 
-The spring held the lever about 8° short of where the arm was told to pull it. The demo aims 16° past the target angle to offset it, holds the lever down for 4 seconds, and lets it return.
+- **The handle lagged its target.** The arm's joints are position servos that give under load, and against the lever spring (about 10 N at the handle) the handle trailed its target by about 8°. The plate meets the rim at 0°, so the demo pulls toward −16° along the lever's arc, slowing near the rim, and holds there for 4 seconds so the plate presses the whole rim.
+- **The cup swung in the grip.** A level grip touches the cup along a short line, so the full cup turned about the jaws. Gripping it 50° downward, just under the rim and above the drink's centre of mass, gives each pad a long contact line and keeps the cup upright.
+- **The rim is wider than the open jaws.** After letting go, the hand pulls straight back out of the machine, under the rim, before moving away.
 
 ## Files
 
