@@ -4,7 +4,9 @@ Two YAM arms cut a taper on the back of a training head with clippers over a com
 
 ## Demo
 
-<!-- Drag the demo video here -->
+https://github.com/user-attachments/assets/368d06a4-f74e-4b84-a6c1-67b9c38f7814
+
+*2× speed. Left to right: left wrist camera, right wrist camera, overhead camera.*
 
 The scripted demo leaves **895 of 896** grid points within tolerance (task score 0.899), on two consecutive runs.
 
