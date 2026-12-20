@@ -6,9 +6,11 @@ Instruction given to the robot: **"Seal the drink."**
 
 ## Demo
 
-<!-- Drag the demo video here -->
+https://github.com/user-attachments/assets/b84ef314-fd9d-4336-9176-52205cb64712
 
-The scripted demo scores **1.0** in about 34 seconds of robot time.
+*Overhead camera. The left arm seats the cup in the holder; the right arm pulls the lever down, holds it for the seal, and lets it back up.*
+
+The scripted demo scores **1.0** in about 31 seconds of robot time.
 
 ## What I built
 
